@@ -1,4 +1,6 @@
 <resources>
+    <string name="hospitals_map">Mapa de Hospitales</string>
+    <string name="hospitals_map_desc">Ver ubicaciones de hospitales cercanos</string>
     <!-- Usuarios -->
     <string name="no_users">No hay usuarios registrados</string>
     <string name="no_users_subtitle">Los usuarios registrados aparecerán aquí</string>

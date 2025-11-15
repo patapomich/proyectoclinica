@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 import com.google.android.material.card.MaterialCardView;
 
 public class MenuActivity extends AppCompatActivity {
-    MaterialCardView cardAddPatient,cardAddDoctor,cardScheduleAppointment,cardViewUsers;
+    MaterialCardView cardAddPatient, cardAddDoctor, cardScheduleAppointment, cardViewUsers, cardHospitalsMap;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,7 +25,6 @@ public class MenuActivity extends AppCompatActivity {
 
         initViews();
         configurarIntents();
-
     }
 
     public void initViews(){
@@ -33,6 +32,7 @@ public class MenuActivity extends AppCompatActivity {
         cardAddDoctor = findViewById(R.id.cardAddDoctor);
         cardScheduleAppointment = findViewById(R.id.cardScheduleAppointment);
         cardViewUsers = findViewById(R.id.cardViewUsers);
+        cardHospitalsMap = findViewById(R.id.cardHospitalsMap);
     }
 
     public void configurarIntents(){
@@ -64,6 +64,14 @@ public class MenuActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(MenuActivity.this, ListUsuariosActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        cardHospitalsMap.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, HospitalsMapActivity.class);
                 startActivity(intent);
             }
         });
