@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opciones de Sexo/Género -->
+    <string-array name="gender_options">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- Especialidades Médicas -->
+    <string-array name="specialty_options">
+        <item>Cardiología</item>
+        <item>Dermatología</item>
+        <item>Endocrinología</item>
+        <item>Gastroenterología</item>
+        <item>Ginecología</item>
+        <item>Neurología</item>
+        <item>Oftalmología</item>
+        <item>Oncología</item>
+        <item>Ortopedia</item>
+        <item>Otorrinolaringología</item>
+        <item>Pediatría</item>
+        <item>Psiquiatría</item>
+        <item>Traumatología</item>
+        <item>Urología</item>
+        <item>Medicina General</item>
+    </string-array>
+</resources>

@@ -1,0 +1,125 @@
+<resources>
+    <!-- Usuarios -->
+    <string name="no_users">No hay usuarios registrados</string>
+    <string name="no_users_subtitle">Los usuarios registrados aparecerán aquí</string>
+    <!-- App Name -->
+    <string name="app_name">ClinicApp</string>
+    <string name="app_subtitle">Sistema de Administración Clínica</string>
+    <string name="version">Versión 1.0.0</string>
+
+    <!-- Common -->
+    <string name="app_logo">Logo de la aplicación</string>
+    <string name="back">Volver</string>
+    <string name="or">O</string>
+    <string name="go">Ir</string>
+    <string name="profile">Perfil</string>
+    <string name="cancel">Cancelar</string>
+    <string name="options">Opciones</string>
+    <string name="date">Fecha</string>
+    <string name="time">Hora</string>
+    <string name="patient">Paciente</string>
+    <string name="doctor">Doctor</string>
+    <string name="reason">Motivo</string>
+
+    <!-- Login Screen -->
+    <string name="welcome">Bienvenido</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="create_account">Crear Cuenta</string>
+
+    <!-- Register Screen -->
+    <string name="create_new_account">Crear Nueva Cuenta</string>
+    <string name="register_subtitle">Completa los datos para registrarte</string>
+    <string name="first_name">Nombre</string>
+    <string name="last_name">Apellido</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="phone">Teléfono</string>
+    <string name="birth_date">Fecha de Nacimiento</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+
+    <!-- Menu Screen -->
+    <string name="clinic_management">Gestión de Clínica</string>
+    <string name="welcome_menu">Panel de Control</string>
+    <string name="menu_subtitle">Selecciona una opción para continuar</string>
+
+    <string name="add_patient">Agregar Paciente</string>
+    <string name="add_patient_desc">Registrar un nuevo paciente en el sistema o ver los ya creados</string>
+
+    <string name="add_doctor">Agregar Doctor</string>
+    <string name="add_doctor_desc">Registrar un nuevo doctor en el sistema o ver los ya creados</string>
+
+    <string name="schedule_appointment">Concretar Cita</string>
+    <string name="schedule_appointment_desc">Agendar una nueva cita médica o ver las ya agendadas</string>
+
+    <string name="view_users">Ver Usuarios</string>
+    <string name="view_users_desc">Consultar lista de usuarios registrados</string>
+
+    <!-- Patient Form -->
+    <string name="patient_form_title">Registro de Paciente</string>
+    <string name="patient_form_subtitle">Complete los datos del paciente</string>
+    <string name="ci">Carnet de Identidad</string>
+    <string name="gender">Sexo</string>
+    <string name="address">Dirección</string>
+    <string name="save_patient">Guardar Paciente</string>
+
+    <!-- Doctor Form -->
+    <string name="doctor_form_title">Registro de Doctor</string>
+    <string name="doctor_form_subtitle">Complete los datos del doctor</string>
+    <string name="specialty">Especialidad</string>
+    <string name="professional_license">Matrícula Profesional</string>
+    <string name="save_doctor">Guardar Doctor</string>
+
+    <!-- Appointment Form -->
+    <string name="appointment_form_title">Agendar Cita</string>
+    <string name="appointment_form_subtitle">Complete los datos de la cita</string>
+    <string name="select_patient">Seleccionar Paciente</string>
+    <string name="select_doctor">Seleccionar Doctor</string>
+    <string name="appointment_date">Fecha de Cita</string>
+    <string name="appointment_time">Hora de Cita</string>
+    <string name="appointment_reason">Motivo de Consulta</string>
+    <string name="save_appointment">Guardar Cita</string>
+
+    <!-- Modules -->
+    <string name="patients_module">Pacientes</string>
+    <string name="doctors_module">Doctores</string>
+    <string name="appointments_module">Citas</string>
+
+    <!-- Options Screens -->
+    <string name="patient_options_subtitle">¿Qué deseas hacer?</string>
+    <string name="doctor_options_subtitle">¿Qué deseas hacer?</string>
+    <string name="appointment_options_subtitle">¿Qué deseas hacer?</string>
+
+    <string name="view_patients_list">Ver Lista de Pacientes</string>
+    <string name="add_new_patient">Agregar Nuevo Paciente</string>
+
+    <string name="view_doctors_list">Ver Lista de Doctores</string>
+    <string name="add_new_doctor">Agregar Nuevo Doctor</string>
+
+    <string name="view_appointments_list">Ver Lista de Citas</string>
+    <string name="schedule_new_appointment">Agendar Nueva Cita</string>
+
+    <!-- Lists -->
+    <string name="patients_list">Lista de Pacientes</string>
+    <string name="doctors_list">Lista de Doctores</string>
+    <string name="appointments_list">Lista de Citas</string>
+
+    <!-- Empty States -->
+    <string name="no_patients">No hay pacientes registrados</string>
+    <string name="no_patients_subtitle">Agrega tu primer paciente</string>
+
+    <string name="no_doctors">No hay doctores registrados</string>
+    <string name="no_doctors_subtitle">Agrega tu primer doctor</string>
+
+    <string name="no_appointments">No hay citas agendadas</string>
+    <string name="no_appointments_subtitle">Agenda tu primera cita</string>
+    <string name="agregar_paciente">Agregar paciente</string>
+    <string name="no_usuarios">No hay usuarios registrados</string>
+    <string name="no_usuarios_subtittle">No hay usuarios registrados</string>
+    <string name="module_patient">Modulo de Pacientes</string>
+    <string name="module_doctor">Modulo de Doctores</string>
+    <string name="module_date">Modulo de Citas</string>
+
+</resources>
