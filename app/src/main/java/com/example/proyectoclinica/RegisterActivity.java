@@ -184,7 +184,7 @@ public class RegisterActivity extends AppCompatActivity {
 
         if (resultado) {
             Toast.makeText(this, "Usuario registrado exitosamente", Toast.LENGTH_SHORT).show();
-            Intent intent = new Intent(RegisterActivity.this, MenuActivity.class);
+            Intent intent = new Intent(RegisterActivity.this, LoginActivity.class);
             startActivity(intent);
             finish();
         } else {

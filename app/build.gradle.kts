@@ -41,4 +41,9 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
     implementation("org.osmdroid:osmdroid-android:6.1.18")
+
+    // Retrofit para peticiones a la API
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    // Convertidor Gson para Retrofit
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
 }

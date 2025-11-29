@@ -123,5 +123,7 @@
     <string name="module_patient">Modulo de Pacientes</string>
     <string name="module_doctor">Modulo de Doctores</string>
     <string name="module_date">Modulo de Citas</string>
+    <string name="correo">Correo Electronico</string>
+    <string name="logout">cerrar sesion</string>
 
 </resources>

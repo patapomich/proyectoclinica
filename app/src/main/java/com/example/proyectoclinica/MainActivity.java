@@ -2,6 +2,8 @@ package com.example.proyectoclinica;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.view.View;
 import android.widget.ProgressBar;
 
@@ -12,7 +14,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-    ProgressBar progressBar;
+
+    private static final int SPLASH_DELAY = 3000; // 3 segundos
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,14 +23,17 @@ public class MainActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
 
-        progressBar = findViewById(R.id.progressBar);
-        progressBar.setOnClickListener(new View.OnClickListener() {
+        // Usar un Handler para retrasar el inicio de LoginActivity
+        new Handler(Looper.getMainLooper()).postDelayed(new Runnable() {
             @Override
-            public void onClick(View v) {
+            public void run() {
+                // Crear un Intent para iniciar LoginActivity
                 Intent intent = new Intent(MainActivity.this, LoginActivity.class);
                 startActivity(intent);
-            }
-        });
 
+                // Finalizar MainActivity para que el usuario no pueda volver a ella
+                finish();
+            }
+        }, SPLASH_DELAY);
     }
 }

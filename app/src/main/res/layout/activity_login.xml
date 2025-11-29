@@ -47,7 +47,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="40dp"
-            android:hint="@string/username"
+            android:hint="@string/correo"
             app:startIconTint="@color/icon_tint"
             app:boxStrokeColor="@color/primary_color"
             app:hintTextColor="@color/primary_color"

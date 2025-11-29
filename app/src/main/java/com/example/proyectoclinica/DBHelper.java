@@ -102,6 +102,12 @@ public class DBHelper extends SQLiteOpenHelper {
         return resultado != -1;
     }
 
+    public Cursor verificarUsuario(String correo, String contraseña) {
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery("SELECT * FROM " + TABLE_USUARIOS + " WHERE correo = ? AND contraseña = ?", new String[]{correo, contraseña});
+        return cursor;
+    }
+
     public List<Usuario> obtenerTodosLosUsuarios() {
         List<Usuario> lista = new ArrayList<>();
         SQLiteDatabase db = this.getReadableDatabase();

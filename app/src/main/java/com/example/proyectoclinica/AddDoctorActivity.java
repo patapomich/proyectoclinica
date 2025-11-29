@@ -6,6 +6,7 @@ import android.widget.ArrayAdapter;
 import android.widget.AutoCompleteTextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.SwitchCompat;
 import androidx.appcompat.widget.Toolbar;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.textfield.TextInputEditText;
@@ -40,6 +41,9 @@ public class AddDoctorActivity extends AppCompatActivity implements SensorEventL
     private static final int SHAKE_SLOP_TIME_MS = 500; // Tiempo mínimo entre sacudidas
     private long mShakeTimestamp;
 
+    private boolean isSensorEnabled = false;
+    private SwitchCompat shakeToClearSwitch;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -49,6 +53,7 @@ public class AddDoctorActivity extends AppCompatActivity implements SensorEventL
         configurarToolbar();
         configurarDropdownEspecialidad();
         configurarIntents();
+        configurarSensor();
 
         // **NUEVO: Inicialización del Acelerómetro**
         sensorManager = (SensorManager) getSystemService(SENSOR_SERVICE);
@@ -63,7 +68,7 @@ public class AddDoctorActivity extends AppCompatActivity implements SensorEventL
     @Override
     protected void onResume() {
         super.onResume();
-        if (sensorManager != null) {
+        if (isSensorEnabled) {
             sensorManager.registerListener(this, accelerometer, SensorManager.SENSOR_DELAY_UI);
         }
     }
@@ -71,14 +76,14 @@ public class AddDoctorActivity extends AppCompatActivity implements SensorEventL
     @Override
     protected void onPause() {
         super.onPause();
-        if (sensorManager != null) {
+        if (isSensorEnabled) {
             sensorManager.unregisterListener(this);
         }
     }
 
     @Override
     public void onSensorChanged(SensorEvent event) {
-        if (event.sensor.getType() == Sensor.TYPE_ACCELEROMETER) {
+        if (isSensorEnabled && event.sensor.getType() == Sensor.TYPE_ACCELEROMETER) {
             float x = event.values[0];
             float y = event.values[1];
             float z = event.values[2];
@@ -153,6 +158,22 @@ public class AddDoctorActivity extends AppCompatActivity implements SensorEventL
 
         // Toolbar
         toolbar = findViewById(R.id.toolbar);
+
+        //Switch
+        shakeToClearSwitch = findViewById(R.id.shake_to_clear_switch);
+    }
+
+    private void configurarSensor() {
+        shakeToClearSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            isSensorEnabled = isChecked;
+            if (isChecked) {
+                sensorManager.registerListener(AddDoctorActivity.this, accelerometer, SensorManager.SENSOR_DELAY_UI);
+                Toast.makeText(this, "Sensor activado", Toast.LENGTH_SHORT).show();
+            } else {
+                sensorManager.unregisterListener(AddDoctorActivity.this);
+                Toast.makeText(this, "Sensor desactivado", Toast.LENGTH_SHORT).show();
+            }
+        });
     }
 
     public void configurarToolbar() {
